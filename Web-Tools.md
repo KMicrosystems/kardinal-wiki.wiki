@@ -23,8 +23,4 @@
     <h3><a href="https://atom.io/">Atom</a></h3>
     <div>We use Atom as our text editor as it works great with Meteor and React and all of the above.</div>
   </li>
-  <li>
-    <h3><a href="https://atom.io/">Atom</a></h3>
-    <div>We use Atom as our text editor as it works great with Meteor and React and all of the above.</div>
-  </li>
 </ul>
