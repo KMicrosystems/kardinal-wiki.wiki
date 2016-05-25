@@ -5,7 +5,7 @@
   <li>
     <h3><a href="http://www.meteor.com/">Meteor</a></h3>
     <div>We use Meteor as our backend for mobile apps, and our web services. It provides great reactivity and a great community.</div>
-    <div><a href="">Check out the Meteor section of the wiki</a> for Meteor specific tools we use.</div>
+    <div><a href="https://github.com/KMicrosystems/kardinal-wiki/wiki/Meteor-Tools">Check out the Meteor section of the wiki</a> for Meteor specific tools we use.</div>
   </li>
   <li>
     <h3><a href="https://facebook.github.io/react/">React</a></h3>
