@@ -1,5 +1,5 @@
-<h2>The following is a general list of the web tools we use at Kardinal.</h2>
-<p>and some resources to learn them.</p>
+<h2>Here are the main tools we use!</h2>
+<p>(to add soon) some resources to learn them.</p>
 
 <ul>
   <li>
