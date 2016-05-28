@@ -1,5 +1,5 @@
 <h2>All our Meteor goodies.</h2>
-<div>Below is a list of learning resources!</div>
+<div>Below is a list of learning resources! More to come.</div>
 <ul>
 <li><a href="https://medium.com/modern-user-interfaces/mastering-meteor-redux-syllabus-9bf9e1515cbf#.4c3cjb2pp">Meteor + React + Redux app tutorial</a></li>
 <li><a href="http://guide.meteor.com/">The official Meteor guide</a><div><i>We follow the practices outlined in the guide; so if there is ever a question on how to do something find the answer there.</i></div></li>
